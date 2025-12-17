@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery – Emily Fei</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">
+        <img
+          src="images/logo.svg"
+          width="90"
+          height="70"
+          alt="Emily logo">
+      </a>
+      <nav class="nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="gallery-page">
+
+    <h1 class="page-title">Gallery</h1>
+
+
+    <div class="gallery-container">
+      <!-- FOOD -->
+      <section class="gallery-block">
+        <h2>Food</h2>
+        <p class="gallery-desc">
+          I love trying different cuisines, especially Japanese, Korean, and Thai food. Exploring new flavors is one of my favorite ways to enjoy time with friends.
+        </p>
+        <img 
+          src="images/food.jpg"
+          srcset="images/food.jpg 1x, images/food@2x.jpg 2x"
+          width="400"
+          height="600" 
+          alt="Japanese sukiyaki dinner setup">
+      </section>
+
+      <!-- HANNI -->
+      <section class="gallery-block">
+        <h2>Hanni</h2>
+        <p class="gallery-desc">
+          Hanni is my Siberian cat and an important part of my daily life. She makes every day more comforting.
+        </p>
+        <img 
+          src="images/hanni.jpg"
+          srcset="images/hanni.jpg 1x, images/hanni@2x.jpg 2x"
+          width="400"
+          height="750" 
+          alt="Hanni resting on the counter">
+      </section>
+
+      <!-- TRAVEL -->
+      <section class="gallery-block">
+        <h2>Travel</h2>
+        <p class="gallery-desc">
+          I love traveling and discovering new places. This photo was taken in San Juan, Puerto Rico during Thanksgiving.
+        </p>
+        <img 
+          src="images/travel.jpg"
+          srcset="images/travel.jpg 1x, images/travel@2x.jpg 2x"
+          width="350"
+          height="600" 
+          alt="Travel photo in San Juan Puerto Rico">
+      </section>
+
+      <!-- CONCERT -->
+      <section class="gallery-block">
+        <h2>Concert</h2>
+        <p class="gallery-desc">
+          JJ Lin is one of my favorite singers, and this video is from his concert in New York last year. Experiencing his music live was one of the most memorable moments for me.
+        </p>
+        <video controls width="400" height="600">
+          <source src="media/concert.mp4" type="video/mp4">
+        </video>
+      </section>
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    © 2025 Emily Fei
+  </footer>
+
+</body>
+</html>

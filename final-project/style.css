@@ -1,0 +1,359 @@
+/* --------------------------------------------------
+   FONT-FACE (Crimson Text)
+-------------------------------------------------- */
+@font-face {
+  font-family: "CrimsonText";
+  src: url("fonts/CrimsonText-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "CrimsonText";
+  src: url("fonts/CrimsonText-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "CrimsonText";
+  src: url("fonts/CrimsonText-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "CrimsonText";
+  src: url("fonts/CrimsonText-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+}
+
+/* --------------------------------------------------
+   GLOBAL
+-------------------------------------------------- */
+* { 
+  box-sizing: border-box; 
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #F3EDE6;
+  color: #3F322C;
+  font-family: "CrimsonText", serif;
+  line-height: 1.6;
+}
+
+main img,
+main video { 
+  max-width: 100%; 
+  display: block; 
+}
+
+a { 
+  color: inherit; 
+}
+
+/* Link states */
+a:link {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:visited {
+  color: inherit;
+}
+
+a:hover {
+  opacity: 0.7;
+  text-decoration: underline;
+}
+
+a:active {
+  opacity: 0.55;
+}
+
+/* Keyboard accessibility */
+a:focus-visible {
+  outline: 2px solid rgba(63, 50, 44, 0.45);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* --------------------------------------------------
+   HEADER / NAV
+-------------------------------------------------- */
+.site-header {
+  width: 100%;
+  padding: 20px 40px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background: transparent;
+  z-index: 1000;
+  transition: transform 0.3s ease;
+}
+
+.site-header.hide { 
+  transform: translateY(-100%); 
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav {
+  display: flex;
+  justify-content: flex-end;
+  gap: 28px;
+}
+
+.nav-link {
+  font-size: 1rem;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.nav-link:hover { 
+  opacity: 0.6; 
+}
+
+/* --------------------------------------------------
+   HOME / HERO
+-------------------------------------------------- */
+.hero {
+  min-height: 92vh;
+  padding: 110px 9vw 60px;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.hero-text { 
+  max-width: 620px; 
+}
+
+.hero h1 {
+  font-size: 4rem;
+  margin: 0 0 10px 0;
+}
+
+.subtitle {
+  font-size: 1.25rem;
+  max-width: 520px;
+  margin: 0 0 18px 0;
+  color: #5f5957;
+}
+
+.hero-photos {
+  display: grid;
+  gap: 18px;
+}
+
+.hero-photos figure {
+  margin: 0;
+}
+
+.hero-photos img {
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+}
+
+.photo-btn {
+  margin-top: 18px;
+  padding: 10px 14px;
+  border: 1px solid rgba(63, 50, 44, 0.35);
+  background: transparent;
+  border-radius: 999px;
+  font: inherit;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.photo-btn:hover { 
+  opacity: 0.85; 
+}
+
+/* --------------------------------------------------
+   PAGE TITLES
+-------------------------------------------------- */
+.page-title {
+  font-size: 3rem;
+  margin: 120px 0 24px;
+  padding: 0;
+}
+
+.page-intro {
+  margin-bottom: 40px;
+  font-size: 1.1rem;
+}
+
+/* --------------------------------------------------
+   PROJECTS PAGE
+-------------------------------------------------- */
+.projects-page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 9vw 80px;
+  box-sizing: border-box;
+}
+
+.project-section {
+  max-width: none;
+  padding: 40px 0;
+}
+
+.project-section h2 {
+  font-size: 2.6rem;
+  line-height: 1.05;
+  margin: 0 0 12px;
+}
+
+.project-section p {
+  color: #5f5957;
+  margin-bottom: 16px;
+}
+
+/* Project Gallery */
+.project-gallery {
+  display: grid;
+  gap: 24px;
+  margin-top: 32px;
+}
+
+.project-gallery figure {
+  margin: 0;
+}
+
+.project-gallery img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.project-gallery figcaption {
+  margin-top: 8px;
+  font-size: 0.95rem;
+  color: #5f5957;
+  font-style: italic;
+}
+
+/* Project Link */
+.project-link {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 10px 20px;
+  border: 1px solid rgba(63, 50, 44, 0.35);
+  border-radius: 6px;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.project-link:hover {
+  opacity: 0.7;
+}
+
+/* --------------------------------------------------
+   GALLERY PAGE
+-------------------------------------------------- */
+.gallery-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px 60px;
+}
+
+.gallery-container {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 80px;
+}
+
+.gallery-block {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.gallery-block h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.gallery-desc {
+  max-width: 650px;
+  margin: 0 auto 25px auto;
+  line-height: 1.6;
+  color: #5f5957;
+}
+
+.gallery-block img {
+  width: 100%;
+  max-width: 520px;
+  height: auto;
+  aspect-ratio: 2/3;
+  object-fit: cover;
+  border-radius: 12px;
+  margin: 0 auto;
+}
+
+.gallery-block video {
+  width: 100%;
+  max-width: 520px;
+  height: auto;
+  aspect-ratio: 2/3;
+  object-fit: cover;
+  border-radius: 12px;
+  margin: 0 auto;
+}
+
+/* --------------------------------------------------
+   FOOTER
+-------------------------------------------------- */
+.footer {
+  text-align: center;
+  padding: 40px 0;
+  font-size: 1rem;
+  opacity: 0.7;
+}
+
+/* --------------------------------------------------
+   RESPONSIVE
+-------------------------------------------------- */
+@media (max-width: 900px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .site-header { 
+    padding: 18px 20px; 
+  }
+  
+  .page-title { 
+    padding: 0 20px; 
+  }
+  
+  .projects-page { 
+    padding: 0 20px 60px; 
+  }
+  
+  .project-section { 
+    padding: 36px 0; 
+  }
+  
+  .gallery-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (min-width: 901px) {
+  .gallery-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 60px 40px;
+  }
+}
